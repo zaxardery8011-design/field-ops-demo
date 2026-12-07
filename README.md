@@ -1,6 +1,8 @@
 # field-ops-demo
 
 > **參考用，不再維護。**
+>
+> **Current status:** reference only, not maintained.
 
 給想看外勤介面流程的人使用的單檔示範：上下班打卡、工地派工與工作回報。HTML、CSS、JavaScript 都在 `index.html`；不需要套件安裝或 build。頁面資料皆為虛構示範。
 
